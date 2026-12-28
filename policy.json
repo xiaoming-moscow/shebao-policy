@@ -1,1 +1,396 @@
-{"version":20261228,"dataDate":"2026-12-28","cities":{}}
+{
+  "version": 20261228,
+  "dataDate": "2026-12-28",
+  "cities": {
+    "上海": {
+      "medicalYearsMale": {
+        "value": 15,
+        "source": "上海市医保局",
+        "sourceUrl": "https://ybj.sh.gov.cn/cb_jbdyl/20260629/3318d1479e9146c6bbafdac988f5737d.html",
+        "effectiveDate": "2026-06-29"
+      },
+      "medicalLocalYears": {
+        "value": 0,
+        "source": "上海市医保局",
+        "sourceUrl": "https://ybj.sh.gov.cn/cb_jbdyl/20260629/3318d1479e9146c6bbafdac988f5737d.html",
+        "effectiveDate": "2026-06-29"
+      },
+      "flexiblePrice": {
+        "value": 2264,
+        "source": "上海市人社局",
+        "sourceUrl": "https://rsj.sh.gov.cn/",
+        "effectiveDate": ""
+      },
+      "minWage": {
+        "value": 2740,
+        "source": "上海市人社局",
+        "sourceUrl": "https://rsj.sh.gov.cn/",
+        "effectiveDate": ""
+      }
+    },
+    "北京": {
+      "medicalYearsMale": {
+        "value": 25,
+        "source": "北京市医保局",
+        "sourceUrl": "https://ybj.beijing.gov.cn/",
+        "effectiveDate": ""
+      },
+      "medicalLocalYears": {
+        "value": 10,
+        "source": "北京市医保局",
+        "sourceUrl": "https://ybj.beijing.gov.cn/",
+        "effectiveDate": ""
+      },
+      "flexiblePrice": {
+        "value": 2048,
+        "source": "北京市人社局",
+        "sourceUrl": "https://rsj.beijing.gov.cn/",
+        "effectiveDate": ""
+      },
+      "minWage": {
+        "value": 2540,
+        "source": "北京市人社局",
+        "sourceUrl": "https://rsj.beijing.gov.cn/",
+        "effectiveDate": ""
+      }
+    },
+    "成都": {
+      "medicalYearsMale": {
+        "value": 20,
+        "source": "成都市医保局",
+        "sourceUrl": "https://cdyb.chengdu.gov.cn/",
+        "effectiveDate": ""
+      },
+      "medicalLocalYears": {
+        "value": 15,
+        "source": "成都市医保局",
+        "sourceUrl": "https://cdyb.chengdu.gov.cn/",
+        "effectiveDate": ""
+      },
+      "flexiblePrice": {
+        "value": 1253,
+        "source": "成都市人社局",
+        "sourceUrl": "https://cdhrss.chengdu.gov.cn/",
+        "effectiveDate": ""
+      },
+      "minWage": {
+        "value": 2500,
+        "source": "四川省人社厅",
+        "sourceUrl": "https://rst.sc.gov.cn/",
+        "effectiveDate": ""
+      }
+    },
+    "杭州": {
+      "medicalYearsMale": {
+        "value": 20,
+        "source": "杭州市医保局（本地年限待核实）",
+        "sourceUrl": "https://ybj.hangzhou.gov.cn/",
+        "effectiveDate": ""
+      },
+      "medicalLocalYears": {
+        "value": 15,
+        "source": "杭州市医保局（本地年限待核实）",
+        "sourceUrl": "https://ybj.hangzhou.gov.cn/",
+        "effectiveDate": ""
+      },
+      "flexiblePrice": {
+        "value": 1511,
+        "source": "杭州市人社局",
+        "sourceUrl": "https://hrss.hangzhou.gov.cn/",
+        "effectiveDate": ""
+      },
+      "minWage": {
+        "value": 2660,
+        "source": "浙江省人社厅",
+        "sourceUrl": "https://rlsbt.zj.gov.cn/",
+        "effectiveDate": ""
+      }
+    },
+    "宁波": {
+      "medicalYearsMale": {
+        "value": 20,
+        "source": "宁波市医保局",
+        "sourceUrl": "https://ybj.ningbo.gov.cn/",
+        "effectiveDate": ""
+      },
+      "medicalLocalYears": {
+        "value": 10,
+        "source": "宁波市医保局",
+        "sourceUrl": "https://ybj.ningbo.gov.cn/",
+        "effectiveDate": ""
+      },
+      "flexiblePrice": {
+        "value": 0,
+        "source": "宁波市人社局（待核实）",
+        "sourceUrl": "https://rsj.ningbo.gov.cn/",
+        "effectiveDate": ""
+      },
+      "minWage": {
+        "value": 2660,
+        "source": "浙江省人社厅",
+        "sourceUrl": "https://rlsbt.zj.gov.cn/",
+        "effectiveDate": ""
+      }
+    },
+    "深圳": {
+      "medicalYearsMale": {
+        "value": 30,
+        "source": "广东省医保局（2030统一口径）",
+        "sourceUrl": "https://hsa.gd.gov.cn/",
+        "effectiveDate": "2030-01-01"
+      },
+      "medicalLocalYears": {
+        "value": 10,
+        "source": "广东省医保局（2030统一口径）",
+        "sourceUrl": "https://hsa.gd.gov.cn/",
+        "effectiveDate": "2030-01-01"
+      },
+      "flexiblePrice": {
+        "value": 1679,
+        "source": "深圳市人社局/医保局",
+        "sourceUrl": "https://hrss.sz.gov.cn/",
+        "effectiveDate": "2027-01-01"
+      },
+      "minWage": {
+        "value": 2700,
+        "source": "广东省人社厅",
+        "sourceUrl": "https://hrss.gd.gov.cn/",
+        "effectiveDate": ""
+      }
+    },
+    "广州": {
+      "medicalYearsMale": {
+        "value": 30,
+        "source": "广东省医保局（2030统一口径）",
+        "sourceUrl": "https://hsa.gd.gov.cn/",
+        "effectiveDate": "2030-01-01"
+      },
+      "medicalLocalYears": {
+        "value": 10,
+        "source": "广东省医保局（2030统一口径）",
+        "sourceUrl": "https://hsa.gd.gov.cn/",
+        "effectiveDate": "2030-01-01"
+      },
+      "flexiblePrice": {
+        "value": 1603,
+        "source": "广州市人社局",
+        "sourceUrl": "https://rsj.gz.gov.cn/",
+        "effectiveDate": ""
+      },
+      "minWage": {
+        "value": 2680,
+        "source": "广东省人社厅",
+        "sourceUrl": "https://hrss.gd.gov.cn/",
+        "effectiveDate": ""
+      }
+    },
+    "南京": {
+      "medicalYearsMale": {
+        "value": 25,
+        "source": "江苏省医保局",
+        "sourceUrl": "https://www.jiangsu.gov.cn/jact/front/mailpubdetail.do?transactId=349021&sysid=202",
+        "effectiveDate": "2023-06-01"
+      },
+      "medicalLocalYears": {
+        "value": 0,
+        "source": "江苏省医保局",
+        "sourceUrl": "https://www.jiangsu.gov.cn/jact/front/mailpubdetail.do?transactId=349021&sysid=202",
+        "effectiveDate": "2023-06-01"
+      },
+      "flexiblePrice": {
+        "value": 0,
+        "source": "江苏省人社厅（待核实）",
+        "sourceUrl": "https://jshrss.jiangsu.gov.cn/",
+        "effectiveDate": ""
+      },
+      "minWage": {
+        "value": 2660,
+        "source": "江苏省人社厅",
+        "sourceUrl": "https://jshrss.jiangsu.gov.cn/",
+        "effectiveDate": ""
+      }
+    },
+    "苏州": {
+      "medicalYearsMale": {
+        "value": 25,
+        "source": "江苏省医保局",
+        "sourceUrl": "https://www.jiangsu.gov.cn/jact/front/mailpubdetail.do?transactId=349021&sysid=202",
+        "effectiveDate": "2023-06-01"
+      },
+      "medicalLocalYears": {
+        "value": 0,
+        "source": "江苏省医保局",
+        "sourceUrl": "https://www.jiangsu.gov.cn/jact/front/mailpubdetail.do?transactId=349021&sysid=202",
+        "effectiveDate": "2023-06-01"
+      },
+      "flexiblePrice": {
+        "value": 0,
+        "source": "江苏省人社厅（待核实）",
+        "sourceUrl": "https://jshrss.jiangsu.gov.cn/",
+        "effectiveDate": ""
+      },
+      "minWage": {
+        "value": 2660,
+        "source": "江苏省人社厅",
+        "sourceUrl": "https://jshrss.jiangsu.gov.cn/",
+        "effectiveDate": ""
+      }
+    },
+    "天津": {
+      "medicalYearsMale": {
+        "value": 25,
+        "source": "天津市医保局",
+        "sourceUrl": "https://ylbz.tj.gov.cn/",
+        "effectiveDate": ""
+      },
+      "medicalLocalYears": {
+        "value": 5,
+        "source": "天津市医保局",
+        "sourceUrl": "https://ylbz.tj.gov.cn/",
+        "effectiveDate": ""
+      },
+      "flexiblePrice": {
+        "value": 0,
+        "source": "天津市人社局（待核实）",
+        "sourceUrl": "https://hrss.tj.gov.cn/",
+        "effectiveDate": ""
+      },
+      "minWage": {
+        "value": 2510,
+        "source": "天津市人社局",
+        "sourceUrl": "https://hrss.tj.gov.cn/",
+        "effectiveDate": ""
+      }
+    },
+    "厦门": {
+      "medicalYearsMale": {
+        "value": 25,
+        "source": "厦门市医保局（本地年限待核实）",
+        "sourceUrl": "https://ylbz.xm.gov.cn/",
+        "effectiveDate": ""
+      },
+      "medicalLocalYears": {
+        "value": 15,
+        "source": "厦门市医保局（本地年限待核实）",
+        "sourceUrl": "https://ylbz.xm.gov.cn/",
+        "effectiveDate": ""
+      },
+      "flexiblePrice": {
+        "value": 0,
+        "source": "厦门市人社局（待核实）",
+        "sourceUrl": "https://hrss.xm.gov.cn/",
+        "effectiveDate": ""
+      },
+      "minWage": {
+        "value": 2265,
+        "source": "福建省人社厅",
+        "sourceUrl": "https://rst.fujian.gov.cn/",
+        "effectiveDate": ""
+      }
+    },
+    "重庆": {
+      "medicalYearsMale": {
+        "value": 30,
+        "source": "重庆市政府/医保局",
+        "sourceUrl": "https://www.cq.gov.cn/zwgk/zfxxgkml/zcjd_120614/bmjd/201909/t20190912_8804848.html",
+        "effectiveDate": ""
+      },
+      "medicalLocalYears": {
+        "value": 10,
+        "source": "重庆市政府/医保局",
+        "sourceUrl": "https://www.cq.gov.cn/zwgk/zfxxgkml/zcjd_120614/bmjd/201909/t20190912_8804848.html",
+        "effectiveDate": ""
+      },
+      "flexiblePrice": {
+        "value": 1178,
+        "source": "重庆市税务局/医保局",
+        "sourceUrl": "http://www.cq.gov.cn/ywdt/jrcq/202612/t20261219_16792719.html",
+        "effectiveDate": "2027-01-01"
+      },
+      "minWage": {
+        "value": 2500,
+        "source": "重庆市人社局",
+        "sourceUrl": "https://rlsbj.cq.gov.cn/",
+        "effectiveDate": ""
+      }
+    },
+    "武汉": {
+      "medicalYearsMale": {
+        "value": 30,
+        "source": "武汉市医保局",
+        "sourceUrl": "https://ybj.wuhan.gov.cn/",
+        "effectiveDate": ""
+      },
+      "medicalLocalYears": {
+        "value": 10,
+        "source": "武汉市医保局",
+        "sourceUrl": "https://ybj.wuhan.gov.cn/",
+        "effectiveDate": ""
+      },
+      "flexiblePrice": {
+        "value": 0,
+        "source": "武汉市人社局（待核实）",
+        "sourceUrl": "https://rsj.wuhan.gov.cn/",
+        "effectiveDate": ""
+      },
+      "minWage": {
+        "value": 2400,
+        "source": "湖北省人社厅",
+        "sourceUrl": "https://rst.hubei.gov.cn/",
+        "effectiveDate": ""
+      }
+    },
+    "西安": {
+      "medicalYearsMale": {
+        "value": 30,
+        "source": "西安市医保局（本地年限待核实）",
+        "sourceUrl": "https://ybj.xa.gov.cn/",
+        "effectiveDate": ""
+      },
+      "medicalLocalYears": {
+        "value": 15,
+        "source": "西安市医保局（本地年限待核实）",
+        "sourceUrl": "https://ybj.xa.gov.cn/",
+        "effectiveDate": ""
+      },
+      "flexiblePrice": {
+        "value": 0,
+        "source": "西安市人社局（待核实）",
+        "sourceUrl": "https://xahrss.xa.gov.cn/",
+        "effectiveDate": ""
+      },
+      "minWage": {
+        "value": 2376,
+        "source": "陕西省人社厅",
+        "sourceUrl": "https://rst.shaanxi.gov.cn/",
+        "effectiveDate": ""
+      }
+    },
+    "长沙": {
+      "medicalYearsMale": {
+        "value": 30,
+        "source": "湖南省医保局",
+        "sourceUrl": "https://ybj.hunan.gov.cn/",
+        "effectiveDate": "2028-01-01"
+      },
+      "medicalLocalYears": {
+        "value": 15,
+        "source": "湖南省医保局",
+        "sourceUrl": "https://ybj.hunan.gov.cn/",
+        "effectiveDate": "2028-01-01"
+      },
+      "flexiblePrice": {
+        "value": 0,
+        "source": "长沙市人社局（待核实）",
+        "sourceUrl": "https://rsj.changsha.gov.cn/",
+        "effectiveDate": ""
+      },
+      "minWage": {
+        "value": 2200,
+        "source": "湖南省人社厅",
+        "sourceUrl": "https://rst.hunan.gov.cn/",
+        "effectiveDate": ""
+      }
+    }
+  }
+}
